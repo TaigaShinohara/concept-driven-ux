@@ -16,7 +16,7 @@
 
 ## インストール
 
-このリポジトリを取得し、**3つのスキルすべて**（`skills/concept-driven-ux`、`skills/experience-balance`、`skills/independent-review`）を、同じスキルディレクトリにコピーしてください（Codex では通常 `~/.codex/skills/`）。concept-driven-ux は、他の2つの手順（審査、記録様式、バランス審査）を参照します。
+このリポジトリを取得し、**3つのスキルすべて**（`skills/concept-driven-ux-improvement-skill`、`skills/experience-balance-review-skill`、`skills/design-independent-review-skill`）を、同じスキルディレクトリにコピーしてください（Codex では通常 `~/.codex/skills/`）。concept-driven-ux-improvement-skill は、他の2つの手順（審査、記録様式、バランス審査）を参照します。
 
 - 1つだけ入れた場合、本体は不足する審査を自己チェックとして行い、独立審査・バランス審査は未実施と明記して進みます。
 - `docs/manual-snapshot.md` は由来資料であり、スキルの動作には不要です。コピーしなくても動きます。
@@ -26,9 +26,9 @@
 
 Codex で、対象と希望する範囲を添えて依頼します。
 
-> `$concept-driven-ux` を使って、このアプリの既存機能と初回体験を見直して。まずは設計案まで。
+> `$concept-driven-ux-improvement-skill` を使って、このアプリの既存機能と初回体験を見直して。まずは設計案まで。
 
-> `$concept-driven-ux` を使って、この画面の操作を改善し、実装と検証まで進めて。
+> `$concept-driven-ux-improvement-skill` を使って、この画面の操作を改善し、実装と検証まで進めて。
 
 広い改善ではコンセプトを軸に対象を選びます。特定の修正やレビューのみの依頼は、その範囲に絞ります。
 
@@ -38,11 +38,11 @@ Codex で、対象と希望する範囲を添えて依頼します。
 
 ```text
 体験の設計・改善の依頼
-  → concept-driven-ux（本体）
-      ├─ 全体のバランス審査 → experience-balance と連携
-      └─ 独立審査と記録 → independent-review と連携（審査依頼パック）
-バランスだけの審査 → experience-balance
-審査だけの依頼 → independent-review
+  → concept-driven-ux-improvement-skill（本体）
+      ├─ 全体のバランス審査 → experience-balance-review-skill と連携
+      └─ 独立審査と記録 → design-independent-review-skill と連携（審査依頼パック）
+バランスだけの審査 → experience-balance-review-skill
+審査だけの依頼 → design-independent-review-skill
 資料：docs/manual-snapshot.md（由来を示す保存版。現行手順が優先）
 ```
 
@@ -56,18 +56,18 @@ Codex で、対象と希望する範囲を添えて依頼します。
 | 軽微（意味や流れを保つ細部修正） | 独立審査、または時間差自己審査 | 時間差自己審査を明示して進められる |
 | 通常・大きな変更 | 分離した独立審査が必須 | 調査・設計案・自己チェック・検証計画まで。独立審査は未実施とし、実装を保留 |
 
-別エージェントを起動しただけでは独立審査済みにはしません。時間差自己審査は独立審査として記録しません。既存の独立審査・承認が対象版・目的・範囲に有効なら、その根拠を確認して再利用できます。ユーザーの実装許可だけで独立審査の代用はできません（機械的の自己確認と軽微の時間差自己審査は、区分の規則として定めた経路であり、独立審査の代用ではありません）。詳しくは[審査環境の確認](skills/independent-review/references/review-protocol.md#開始時に審査環境を確認する)を参照してください。
+別エージェントを起動しただけでは独立審査済みにはしません。時間差自己審査は独立審査として記録しません。既存の独立審査・承認が対象版・目的・範囲に有効なら、その根拠を確認して再利用できます。ユーザーの実装許可だけで独立審査の代用はできません（機械的の自己確認と軽微の時間差自己審査は、区分の規則として定めた経路であり、独立審査の代用ではありません）。詳しくは[審査環境の確認](skills/design-independent-review-skill/references/review-protocol.md#開始時に審査環境を確認する)を参照してください。
 
 実装やテストの成功だけで、人間による体験の改善を確認したとは扱いません。[回帰評価](evaluations/README.md)には架空の入力と判定条件を用意しています。
 
 ## 内容
 
-- `skills/concept-driven-ux/SKILL.md` — スキルの入口と手順
-- `skills/concept-driven-ux/references/` — 既存体験の評価、コンセプト達成の最終照合
-- `skills/experience-balance/` — 全体のバランスとテンションカーブを審査する独立スキル（concept-driven-ux と連携）
-- `skills/independent-review/` — 設計成果物の独立審査と記録のスキル（審査依頼パック、区分に比例した審査、差し戻しの反復条件を含む）
+- `skills/concept-driven-ux-improvement-skill/SKILL.md` — スキルの入口と手順
+- `skills/concept-driven-ux-improvement-skill/references/` — 既存体験の評価、コンセプト達成の最終照合
+- `skills/experience-balance-review-skill/` — 全体のバランスとテンションカーブを審査する独立スキル（concept-driven-ux-improvement-skill と連携）
+- `skills/design-independent-review-skill/` — 設計成果物の独立審査と記録のスキル（審査依頼パック、区分に比例した審査、差し戻しの反復条件を含む）
 - `docs/manual-snapshot.md` — 設計マニュアルの保存版（スキル本体とは分けた由来資料）
-- `skills/concept-driven-ux/agents/openai.yaml` — Codex 向け表示情報
+- `skills/concept-driven-ux-improvement-skill/agents/openai.yaml` — Codex 向け表示情報
 - `evaluations/` — 架空の入力による回帰評価の手順と判定条件
 - [CHANGELOG.md](CHANGELOG.md) — スキルの版と変更履歴（現在の版は 0.4.0）
 
