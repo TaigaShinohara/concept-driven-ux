@@ -1,5 +1,14 @@
 # 変更履歴
 
+## Unreleased
+
+### 変更（スキル名の統一）
+- スキル名の規則を「単語の区切りは `-`、末尾は `-skill`、名前から用途が分かること」に統一した。`name`・ディレクトリ名・参照を次のとおり改名。
+  - `concept-driven-ux` → `concept-driven-ux-improvement-skill`
+  - `experience-balance` → `experience-balance-review-skill`
+  - `independent-review` → `design-independent-review-skill`
+- 導入済みの旧名フォルダは残るため、手動で削除するか skills-updater（旧名の自動削除に対応）で更新する。
+
 ## 0.4.0（2026-12-05）
 
 レビュー指摘への対応。規則の意味は変えず、配布と運用の破綻、重さ、記述の重複を直した。
